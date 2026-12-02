@@ -1,0 +1,25 @@
+product_id,product_name,category,sub_category,unit_price,unit_cost
+P001,Smartphone Budget,Technology,Phones,12999,11439
+P002,Smartphone Mid,Technology,Phones,24999,21749
+P003,Smartphone Premium,Technology,Phones,59999,51599
+P004,Laptop Basic,Technology,Laptops,38999,33149
+P005,Laptop Pro,Technology,Laptops,74999,62249
+P006,24 inch Monitor,Technology,Monitors,9999,7999
+P007,Wireless Earbuds,Technology,Accessories,2499,1549
+P008,Power Bank,Technology,Accessories,1499,974
+P009,USB-C Charger,Technology,Accessories,899,521
+P010,Bluetooth Speaker,Technology,Accessories,3499,2239
+P011,Ergonomic Chair,Furniture,Chairs,8499,6289
+P012,Office Chair Basic,Furniture,Chairs,4299,3267
+P013,Study Table,Furniture,Tables,6999,6299
+P014,Conference Table,Furniture,Tables,24999,23249
+P015,Bookshelf,Furniture,Bookcases,5499,4289
+P016,A4 Paper Ream,Office Supplies,Paper,299,179
+P017,Notebook Pack,Office Supplies,Paper,349,202
+P018,Binder Set,Office Supplies,Binders,449,247
+P019,Pen Box,Office Supplies,Stationery,199,100
+P020,Marker Set,Office Supplies,Stationery,399,207
+P021,Storage Box,Office Supplies,Storage,799,495
+P022,File Cabinet,Office Supplies,Storage,7499,5624
+P023,Table Fan,Office Supplies,Appliances,2199,1583
+P024,Electric Kettle,Office Supplies,Appliances,1299,883
